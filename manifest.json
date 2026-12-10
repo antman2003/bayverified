@@ -1,0 +1,30 @@
+{
+ "name": "BayVerified 师傅录",
+ "short_name": "师傅录",
+ "id": "/",
+ "description": "湾区华人装修及家居服务师傅目录，记录每条信息的核实状态和依据。",
+ "lang": "zh-CN",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#18324F",
+ "theme_color": "#18324F",
+ "icons": [
+  {
+   "src": "/assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
