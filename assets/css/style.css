@@ -70,3 +70,7 @@
 /* v1.12 homepage mobile scale stats (2026-11-21): mobile only, inverse of the v1.11 trust panel; the below-fold link is desktop only */
 .mobile-stats{display:none}
 @media (max-width:850px){.mobile-stats{display:block;margin:0 0 22px}.mobile-stats .trust-stats{display:grid;grid-template-columns:1fr 1fr;text-align:center}.mobile-stats .trust-stats>div+div{border-left:1px solid var(--border)}.mobile-stats .trust-stats strong{display:block;font-size:2.4rem;line-height:1.15;color:var(--primary)}.mobile-stats .trust-stats span{font-size:.92rem;color:var(--muted)}.mobile-stats-link{margin:12px 0 0;text-align:center}.mobile-stats-link .text-link{font-size:.9rem;display:inline-block;padding:10px 8px}.home-layout+.below-fold{display:none}}
+/* v1.13 insurance (2026-12-11) */
+.insurance-info{border:1px solid var(--border);border-radius:var(--radius);padding:19px 20px;margin-top:20px}.insurance-info h2{font-size:1.22rem;margin-bottom:10px}.insurance-info h3{font-size:1.05rem;margin:18px 0 8px}.insurance-info p{margin:8px 0}.insurance-info .insurance-sub{color:var(--muted);font-size:.95rem}.insurance-info .small-muted{margin-top:14px}
+.insurance-status{font-weight:700}.insurance-status-insured{color:var(--verified)}.insurance-status-downgraded{color:var(--text)}
+@media (max-width:540px){.insurance-info{padding:15px}}
