@@ -3,8 +3,8 @@
 // never stale while online. Images/icons: stale-while-revalidate.
 // Offline: cached page, else redirect home. Bump CACHE only when the CORE list or
 // the caching policy changes and old entries should be purged.
-const CACHE = 'bayverified-v2'; // v2: logo change 2026-12-10, purge old icons
-const CORE = ['/', '/directory.html', '/assets/css/style.css', '/assets/js/main.js',
+const CACHE = 'bayverified-v3'; // v3: smart search P2 2026-12-14, purge old js/css
+const CORE = ['/', '/directory.html', '/assets/css/style.css?v=4b10d32b3e', '/assets/js/main.js?v=8a6d770444', '/assets/search-index.json?v=711c5cb369',
   '/assets/icons/icon-192.png?v=2', '/assets/icons/icon-512.png?v=2', '/manifest.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
@@ -12,6 +12,10 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
     .then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    .then(() => caches.open(CACHE))
+    .then(c => c.keys().then(reqs => Promise.all(reqs
+      .filter(r => r.url.includes('/assets/search-index.json') && !CORE.some(u => r.url.endsWith(u)))
+      .map(r => c.delete(r)))))
     .then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', e => {

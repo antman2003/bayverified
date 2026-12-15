@@ -1,0 +1,3612 @@
+{
+ "schema_version": "p2-2026-12-14",
+ "count": 239,
+ "city_region": {
+  "Sunnyvale": "南湾",
+  "San Jose": "南湾",
+  "Santa Clara": "南湾",
+  "Cupertino": "南湾",
+  "Mountain View": "南湾",
+  "Palo Alto": "南湾",
+  "Milpitas": "南湾",
+  "Los Altos": "南湾",
+  "Campbell": "南湾",
+  "Saratoga": "南湾",
+  "Los Gatos": "南湾",
+  "Gilroy": "南湾",
+  "Morgan Hill": "南湾",
+  "Fremont": "东湾",
+  "Newark": "东湾",
+  "Union City": "东湾",
+  "Hayward": "东湾",
+  "San Leandro": "东湾",
+  "Oakland": "东湾",
+  "Berkeley": "东湾",
+  "Alameda": "东湾",
+  "Richmond": "东湾",
+  "Dublin": "东湾",
+  "Pleasanton": "东湾",
+  "San Ramon": "东湾",
+  "Danville": "东湾",
+  "Walnut Creek": "东湾",
+  "Concord": "东湾",
+  "San Mateo": "半岛",
+  "Redwood City": "半岛",
+  "San Bruno": "半岛",
+  "Millbrae": "半岛",
+  "Burlingame": "半岛",
+  "Foster City": "半岛",
+  "Menlo Park": "半岛",
+  "San Carlos": "半岛",
+  "Belmont": "半岛",
+  "Daly City": "半岛",
+  "South San Francisco": "半岛",
+  "San Francisco": "旧金山"
+ },
+ "synonyms": {
+  "trades": {
+   "厨浴翻新": [
+    "厨房",
+    "卫生间",
+    "浴室",
+    "厨浴",
+    "厕所",
+    "kitchen",
+    "bathroom",
+    "bath",
+    "厨卫",
+    "洗手间",
+    "厨卫",
+    "卫浴"
+   ],
+   "园艺/庭院": [
+    "园艺",
+    "庭院",
+    "花园",
+    "gardening",
+    "landscaping",
+    "剪树",
+    "树木修剪",
+    "草坪",
+    "yard"
+   ],
+   "地板": [
+    "地板",
+    "flooring",
+    "floor",
+    "木地板",
+    "复合地板",
+    "铺地板",
+    "地板安装",
+    "地毯"
+   ],
+   "太阳能": [
+    "太阳能",
+    "solar",
+    "光伏"
+   ],
+   "小修补/Handyman": [
+    "handyman",
+    "小修补",
+    "小修",
+    "杂修",
+    "修修补补",
+    "小活",
+    "维修师傅"
+   ],
+   "屋顶": [
+    "屋顶",
+    "房顶",
+    "roof",
+    "roofing",
+    "屋顶漏水",
+    "换瓦",
+    "瓦片",
+    "补漏",
+    "roof leak"
+   ],
+   "搬家": [
+    "搬家",
+    "moving",
+    "mover",
+    "搬运"
+   ],
+   "暖气空调": [
+    "空调",
+    "暖气",
+    "冷暖",
+    "hvac",
+    "furnace",
+    "ac",
+    "空调维修",
+    "暖气维修",
+    "不制冷",
+    "不制热",
+    "heat pump",
+    "热泵",
+    "制冷"
+   ],
+   "木工": [
+    "木工",
+    "木匠",
+    "carpenter",
+    "楼梯",
+    "橱柜",
+    "cabinet",
+    "打柜子",
+    "木作"
+   ],
+   "水泥/混凝土": [
+    "水泥",
+    "混凝土",
+    "concrete",
+    "水泥地",
+    "driveway",
+    "走道",
+    "车道"
+   ],
+   "水管": [
+    "水管工",
+    "水管",
+    "plumber",
+    "plumbing",
+    "漏水",
+    "水龙头",
+    "马桶",
+    "热水器",
+    "换铜管",
+    "铜管",
+    "上下水",
+    "水管漏水",
+    "faucet",
+    "toilet",
+    "water heater",
+    "水电",
+    "马桶堵",
+    "防水"
+   ],
+   "油漆": [
+    "油漆",
+    "刷墙",
+    "painting",
+    "painter",
+    "paint",
+    "内外墙",
+    "刷漆",
+    "外墙"
+   ],
+   "泳池": [
+    "泳池",
+    "游泳池",
+    "pool",
+    "泳池清洁",
+    "pool cleaning"
+   ],
+   "瓷砖": [
+    "瓷砖",
+    "地砖",
+    "tile",
+    "贴砖",
+    "墙砖"
+   ],
+   "电工": [
+    "电工",
+    "水电工",
+    "electrician",
+    "electrical",
+    "电路",
+    "换电线",
+    "装灯",
+    "插座",
+    "跳闸",
+    "电箱",
+    "panel",
+    "水电"
+   ],
+   "盖新房/加建": [
+    "盖新房",
+    "新建",
+    "加建",
+    "加盖",
+    "扩建",
+    "adu",
+    "重建",
+    "new construction",
+    "addition",
+    "加建房",
+    "盖房"
+   ],
+   "结构工程师": [
+    "结构工程师",
+    "structural engineer",
+    "结构",
+    "承重墙",
+    "地基",
+    "foundation"
+   ],
+   "装修": [
+    "装修",
+    "全屋装修",
+    "室内装修",
+    "翻新",
+    "remodel",
+    "remodeling",
+    "renovation",
+    "general contractor",
+    "gc",
+    "承包商",
+    "装修公司",
+    "全能"
+   ],
+   "车库门": [
+    "车库门",
+    "garage door",
+    "车库门维修"
+   ],
+   "通渠": [
+    "通渠",
+    "通下水",
+    "下水道",
+    "疏通",
+    "堵了",
+    "drain",
+    "drain cleaning",
+    "sewer",
+    "管道疏通",
+    "下水堵"
+   ],
+   "通风管道清洁": [
+    "通风管道",
+    "风管清洁",
+    "duct cleaning",
+    "duct",
+    "管道清洁"
+   ],
+   "铁艺/围栏": [
+    "铁艺",
+    "铁栏杆",
+    "围栏",
+    "围墙",
+    "fence",
+    "栏杆",
+    "铁门",
+    "篱笆",
+    "栅栏"
+   ],
+   "门窗": [
+    "门窗",
+    "窗户",
+    "换窗",
+    "window",
+    "windows",
+    "玻璃门",
+    "防盗门",
+    "换门",
+    "door"
+   ],
+   "石材/大理石": [
+    "大理石",
+    "石材",
+    "marble",
+    "台面",
+    "countertop"
+   ],
+   "房屋保险": [
+    "房屋保险",
+    "home insurance"
+   ],
+   "建材": [
+    "建材",
+    "建筑材料",
+    "building materials"
+   ]
+  },
+  "areas": {
+   "Berkeley": [
+    "berkeley",
+    "伯克利"
+   ],
+   "Cupertino": [
+    "cupertino",
+    "库比蒂诺",
+    "库比提诺"
+   ],
+   "Daly City": [
+    "daly city"
+   ],
+   "Dublin": [
+    "dublin"
+   ],
+   "Fremont": [
+    "fremont",
+    "弗里蒙特",
+    "菲利蒙",
+    "费利蒙"
+   ],
+   "Hayward": [
+    "hayward"
+   ],
+   "Los Altos": [
+    "los altos"
+   ],
+   "Milpitas": [
+    "milpitas",
+    "苗必达"
+   ],
+   "Mountain View": [
+    "mountain view",
+    "山景城"
+   ],
+   "Oakland": [
+    "oakland",
+    "奥克兰",
+    "屋仑"
+   ],
+   "Palo Alto": [
+    "palo alto",
+    "帕洛阿尔托",
+    "帕罗奥图"
+   ],
+   "Pleasanton": [
+    "pleasanton"
+   ],
+   "Redwood City": [
+    "redwood city",
+    "红木城"
+   ],
+   "San Bruno": [
+    "san bruno"
+   ],
+   "San Jose": [
+    "san jose",
+    "圣何塞",
+    "圣荷西"
+   ],
+   "San Leandro": [
+    "san leandro"
+   ],
+   "San Mateo": [
+    "san mateo",
+    "圣马特奥"
+   ],
+   "San Ramon": [
+    "san ramon"
+   ],
+   "Santa Clara": [
+    "santa clara",
+    "圣克拉拉"
+   ],
+   "South San Francisco": [
+    "south san francisco",
+    "南旧金山"
+   ],
+   "Sunnyvale": [
+    "sunnyvale",
+    "桑尼维尔"
+   ],
+   "Union City": [
+    "union city"
+   ],
+   "东湾": [
+    "东湾",
+    "east bay"
+   ],
+   "北湾": [
+    "北湾",
+    "north bay"
+   ],
+   "半岛": [
+    "半岛",
+    "中半岛",
+    "peninsula",
+    "mid-peninsula"
+   ],
+   "南湾": [
+    "南湾",
+    "south bay",
+    "硅谷",
+    "silicon valley"
+   ],
+   "旧金山": [
+    "旧金山",
+    "san francisco",
+    "sf",
+    "三藩市",
+    "三藩"
+   ],
+   "湾区": [
+    "湾区",
+    "全湾区",
+    "bay area",
+    "整个湾区"
+   ],
+   "Campbell": [
+    "campbell"
+   ],
+   "Saratoga": [
+    "saratoga"
+   ],
+   "Los Gatos": [
+    "los gatos"
+   ],
+   "Gilroy": [
+    "gilroy"
+   ],
+   "Morgan Hill": [
+    "morgan hill"
+   ],
+   "Newark": [
+    "newark"
+   ],
+   "Danville": [
+    "danville"
+   ],
+   "Walnut Creek": [
+    "walnut creek"
+   ],
+   "Concord": [
+    "concord"
+   ],
+   "Richmond": [
+    "richmond"
+   ],
+   "Alameda": [
+    "alameda"
+   ],
+   "Burlingame": [
+    "burlingame"
+   ],
+   "Millbrae": [
+    "millbrae"
+   ],
+   "Foster City": [
+    "foster city"
+   ],
+   "Menlo Park": [
+    "menlo park"
+   ],
+   "San Carlos": [
+    "san carlos"
+   ],
+   "Belmont": [
+    "belmont"
+   ]
+  },
+  "languages": {
+   "台山话": [
+    "台山话"
+   ],
+   "广东话": [
+    "广东话",
+    "粤语",
+    "cantonese"
+   ],
+   "普通话": [
+    "普通话",
+    "国语",
+    "mandarin"
+   ],
+   "英语": [
+    "英语",
+    "英文",
+    "english"
+   ],
+   "西班牙语": [
+    "西班牙语",
+    "spanish",
+    "西语"
+   ],
+   "中文": [
+    "中文",
+    "华语",
+    "会中文",
+    "讲中文",
+    "说中文",
+    "chinese"
+   ]
+  }
+ },
+ "records": [
+  {
+   "slug": "long-shifu",
+   "trades": [
+    "盖新房/加建"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "luo-mujiang",
+   "trades": [
+    "装修",
+    "地板",
+    "木工"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "peter",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "lai-yong-shifu",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "地板",
+    "瓷砖",
+    "油漆",
+    "门窗"
+   ],
+   "regions": [
+    "南湾",
+    "东湾",
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "liao-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "david-meng",
+   "trades": [
+    "装修",
+    "门窗"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "tony-li",
+   "trades": [
+    "装修",
+    "盖新房/加建",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "地板",
+    "油漆"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "selina",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "通渠",
+    "屋顶",
+    "地板",
+    "油漆",
+    "太阳能"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "a1-construction-llc",
+   "trades": [
+    "装修",
+    "盖新房/加建",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "通渠",
+    "油漆"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "xingqi-mile-le",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "地板",
+    "瓷砖",
+    "门窗"
+   ],
+   "regions": [
+    "湾区",
+    "南湾"
+   ],
+   "cities": [
+    "San Jose"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "deng-shifu",
+   "trades": [
+    "暖气空调"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "john-wei",
+   "trades": [
+    "水管",
+    "通渠"
+   ],
+   "regions": [
+    "南湾",
+    "东湾",
+    "半岛"
+   ],
+   "cities": [
+    "Fremont"
+   ],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "zheng-shifu",
+   "trades": [
+    "水管",
+    "通渠"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "youlin-tongqu",
+   "trades": [
+    "水管",
+    "通渠"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wang-shifu-youli",
+   "trades": [
+    "水管"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "fang-shifu",
+   "trades": [
+    "水管",
+    "通渠"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "wang-shifu",
+   "trades": [
+    "电工"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "roger-lin",
+   "trades": [
+    "电工"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "nie-shifu",
+   "trades": [
+    "小修补/Handyman"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "sam-tam",
+   "trades": [
+    "小修补/Handyman"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "dereck",
+   "trades": [
+    "屋顶"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [
+    "广东话"
+   ],
+   "license_state": "other"
+  },
+  {
+   "slug": "yang-shifu",
+   "trades": [
+    "屋顶"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "zhou-shifu",
+   "trades": [
+    "门窗"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "jinghua-glass",
+   "trades": [
+    "门窗"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "jixiang-tiyi-hao",
+   "trades": [
+    "门窗",
+    "铁艺/围栏"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "liang-xiansheng",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "半岛"
+   ],
+   "cities": [
+    "San Bruno"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wu-xiansheng",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [
+    "San Francisco"
+   ],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "li-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "aa-quality-construction",
+   "trades": [
+    "装修",
+    "厨浴翻新"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [
+    "Dublin"
+   ],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "marcelo-electric",
+   "trades": [
+    "电工"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [
+    "Union City"
+   ],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "song-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "zhang-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [
+    "Fremont"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "mingzhu-yin",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "yang-shifu-2",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "world-exterior",
+   "trades": [
+    "屋顶"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "cai-shu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "zhou-shifu-2",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [
+    "San Leandro"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "anthony-chan",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [
+    "San Ramon"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "chen-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "long-ma-construction",
+   "trades": [
+    "装修",
+    "盖新房/加建",
+    "电工",
+    "水管",
+    "地板",
+    "油漆",
+    "门窗"
+   ],
+   "regions": [
+    "南湾",
+    "东湾",
+    "半岛"
+   ],
+   "cities": [
+    "Fremont"
+   ],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "zhang-shifu-zhang",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "pang-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [
+    "San Jose"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "hu-shifu",
+   "trades": [
+    "地板"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "henry",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "feng-shifu",
+   "trades": [
+    "装修",
+    "盖新房/加建",
+    "厨浴翻新",
+    "屋顶",
+    "地板",
+    "瓷砖",
+    "油漆",
+    "门窗"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "lucas-lim",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [
+    "中文"
+   ],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "chen-ben",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "lao-mo-handyman",
+   "trades": [
+    "小修补/Handyman"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "zhang-shifu-2",
+   "trades": [
+    "水管",
+    "暖气空调"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "andy-ling",
+   "trades": [
+    "装修",
+    "盖新房/加建"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "cheng-xiansheng",
+   "trades": [
+    "园艺/庭院"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "zhang-xiansheng-jingyi",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "地板",
+    "油漆"
+   ],
+   "regions": [
+    "南湾",
+    "东湾",
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "hank",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "long-shifu-2",
+   "trades": [
+    "门窗"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "cr-windows-door",
+   "trades": [
+    "门窗"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "zhang-shifu-3",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "huang-shifu",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "地板",
+    "木工",
+    "油漆",
+    "门窗",
+    "铁艺/围栏"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "nian-shifu",
+   "trades": [
+    "装修",
+    "盖新房/加建",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "屋顶",
+    "地板",
+    "瓷砖",
+    "油漆",
+    "门窗",
+    "水泥/混凝土"
+   ],
+   "regions": [
+    "南湾",
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "liu-shifu",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "通渠",
+    "屋顶",
+    "地板"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "henter-fangguan",
+   "trades": [
+    "电工",
+    "水管",
+    "木工",
+    "油漆"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "fei-ge",
+   "trades": [
+    "装修",
+    "地板",
+    "木工"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "breathable-inc",
+   "trades": [
+    "通风管道清洁"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [
+    "英语"
+   ],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "shunshun-moving",
+   "trades": [
+    "搬家"
+   ],
+   "regions": [
+    "湾区",
+    "南湾"
+   ],
+   "cities": [
+    "San Jose"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "handy-plumbing-man",
+   "trades": [
+    "水管",
+    "通渠"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [
+    "英语"
+   ],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wang-shifu-plumber",
+   "trades": [
+    "水管"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "marco-barbosa",
+   "trades": [
+    "泳池"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [
+    "Santa Clara",
+    "Sunnyvale"
+   ],
+   "languages": [
+    "英语",
+    "西班牙语"
+   ],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "li-shifu-3",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "michael-chen",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "地板",
+    "瓷砖",
+    "门窗",
+    "铁艺/围栏"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "guan-xiansheng",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "地板",
+    "瓷砖",
+    "油漆",
+    "门窗"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [
+    "普通话",
+    "广东话",
+    "台山话"
+   ],
+   "license_state": "other"
+  },
+  {
+   "slug": "aero-living",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [
+    "Union City"
+   ],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "carlos",
+   "trades": [
+    "园艺/庭院"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "tomas-li-agency",
+   "trades": [
+    "房屋保险"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "cr-windows-doors",
+   "trades": [
+    "门窗"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [
+    "Hayward"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "contractor-depot-plus",
+   "trades": [
+    "门窗",
+    "建材"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [
+    "San Francisco"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "kassa-kitchen-and-bath",
+   "trades": [
+    "木工"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [
+    "San Jose"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "contractors-warehouse",
+   "trades": [
+    "建材"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [
+    "Santa Clara"
+   ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "xinyu-jianzhu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "wanqu-handyman",
+   "trades": [
+    "小修补/Handyman"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wanqu-zongshu-zhuangxiu",
+   "trades": [
+    "装修",
+    "小修补/Handyman"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wanqu-peter-flooring",
+   "trades": [
+    "地板"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "ricky",
+   "trades": [
+    "暖气空调"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "xiao-cheng-kongtiao",
+   "trades": [
+    "暖气空调"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "bo-zhang",
+   "trades": [
+    "结构工程师"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "mike-quinn-plumbing",
+   "trades": [
+    "水管"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "liu-shifu-garage-door",
+   "trades": [
+    "车库门"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "sunshine-builder-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "ozone-service",
+   "trades": [
+    "暖气空调"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "angeles-tree-service",
+   "trades": [
+    "园艺/庭院"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "cervantes-pool-service",
+   "trades": [
+    "泳池"
+   ],
+   "regions": [
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "yuan-shifu-yangguang",
+   "trades": [
+    "装修",
+    "盖新房/加建"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [
+    "Mountain View",
+    "Sunnyvale",
+    "Cupertino",
+    "Palo Alto",
+    "Los Altos"
+   ],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "vincent-roofing",
+   "trades": [
+    "屋顶"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "peter-pei-power-tech",
+   "trades": [
+    "电工"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "xiao-zhang-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "wanqu-zhuangxiu-luke",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "水管",
+    "屋顶"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "zhi-jiu-zhuangxiu",
+   "trades": [
+    "装修",
+    "屋顶",
+    "园艺/庭院"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wanqu-mh-jiating-weixiu",
+   "trades": [
+    "水管",
+    "通渠",
+    "木工"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "ej-home-services",
+   "trades": [
+    "电工",
+    "水管",
+    "暖气空调"
+   ],
+   "regions": [
+    "南湾",
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "xuanlu-melody-moving",
+   "trades": [
+    "搬家"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "jason-brandt",
+   "trades": [
+    "园艺/庭院"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "plus-one-remodeling",
+   "trades": [
+    "装修",
+    "电工"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "m-c-painting-decorating",
+   "trades": [
+    "油漆"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "cluster-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "successful-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "sun-east-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "star-house-construction-inc",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "happy-construction-group",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "best-forever-construction-company",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "jiacheng-home-improvements",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "d-j-remodeling",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "homee-renovation-llc",
+   "trades": [
+    "装修",
+    "电工"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "pointy-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "scp-architecture-build",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "kmc-construction-corp",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "times-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "dan-you-construction",
+   "trades": [
+    "装修",
+    "电工",
+    "暖气空调"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "reiz-builder-and-constuction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "z-l-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "p-z-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "vanscope-construction",
+   "trades": [
+    "装修",
+    "电工",
+    "水管"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "m-a-general-construction-inc",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "yang-simon-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "weilin-hu",
+   "trades": [
+    "装修",
+    "电工"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "j-c-general-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "honey-badger-brothers-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "arkbuild",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "legend-construction-llc",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "b-b-marble-inc",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "raymond-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "ww-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "y-k",
+   "trades": [
+    "装修",
+    "盖新房/加建"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "c-j-construction",
+   "trades": [
+    "装修",
+    "电工"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "wang-zhi-qiang",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "dingsheng-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "allied-teamwork-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "chenguan-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "all-rooter-plumbing-service",
+   "trades": [
+    "水管"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "liu-f-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "yu-guobin",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "power-in-electric",
+   "trades": [
+    "电工"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "10square-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "mv-quality-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "g-f-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "truewest-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "fortune-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "g-t-construction",
+   "trades": [
+    "装修",
+    "水管"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "li-jianguo",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "h-2-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "alonzo-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "eco-pro-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "kinetic-construction",
+   "trades": [
+    "装修",
+    "电工",
+    "水管"
+   ],
+   "regions": [
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "nextage-constructions",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "alpha-construction-solution-inc",
+   "trades": [
+    "装修",
+    "电工",
+    "水管"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "n-t-general-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "mr-chin-abc-bay-painting-co",
+   "trades": [
+    "油漆"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "lawjas-construction",
+   "trades": [
+    "装修",
+    "电工"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "grandview-builder",
+   "trades": [
+    "装修",
+    "电工",
+    "水管"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "de-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "success-construction",
+   "trades": [
+    "装修",
+    "电工",
+    "水管"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "zhang-tianming",
+   "trades": [
+    "盖新房/加建"
+   ],
+   "regions": [
+    "南湾",
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "best-team-painting",
+   "trades": [
+    "油漆"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "sunnyvale-painting",
+   "trades": [
+    "油漆"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "ho-bok-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "k-w-pacific-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "donald-professional",
+   "trades": [
+    "电工",
+    "水管",
+    "暖气空调"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "kuang-s-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "feng-ding-zhuang-shi-jian-zhu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "xiang-yu-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "yong-xing-jian-zhu-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "jin-ying-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "mei-yi-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "kuai-da-tong-qu",
+   "trades": [
+    "水管"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "a-jie-jian-zhu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wan-qu-nei-wai-zhuang-xiu",
+   "trades": [
+    "装修",
+    "屋顶"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "a-li-jian-zhu-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "you-mu-di-ban",
+   "trades": [
+    "地板"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "zhuan-zuo-da-li-shi",
+   "trades": [
+    "石材/大理石"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "chen-shifu-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "neo",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "lu-ban-da-shi-zhuang-xiu-tuan-dui",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "tian-di-he",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "sheng-man-hua",
+   "trades": [
+    "园艺/庭院"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "yong-sheng-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "bai-hui-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "du-xian-sheng-martin-to",
+   "trades": [
+    "装修",
+    "盖新房/加建"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "leadton-floors",
+   "trades": [
+    "地板"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wan-qu-qian-hou-yuan-zhuang-xiu",
+   "trades": [
+    "园艺/庭院"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "guan-shifu",
+   "trades": [
+    "装修",
+    "屋顶"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "jian-min-zhuang-xiu-tuan-dui",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "xiong-di-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "ou-ya-sen-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "mi-feng-chuang-yi-jian-zhu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "lv-di-jing-guan",
+   "trades": [
+    "园艺/庭院"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "jian-zhou-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "shi-shang-zhuang-xiu-she-ji",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "ke-le",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "jia-an-zhuang-xiu",
+   "trades": [
+    "油漆"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "yang-ge-jian-zhu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wei-lian-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "hao-yun-you-qi",
+   "trades": [
+    "油漆"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "yang-shifu-3",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "le-mei-jia-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "hou-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "mj-nan-wan-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "a-fu-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "jia-zhuang",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "li-shifu-zhuang-xiu-tuan-dui",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "an-jia-tie-yi",
+   "trades": [
+    "门窗",
+    "铁艺/围栏"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "seamless-jian-zhu-she-ji",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "bao-sheng-gong-cheng",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wan-qu-zhuan-ye-tong-qu",
+   "trades": [
+    "水管"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "lc-jian-zhu",
+   "trades": [
+    "装修",
+    "电工",
+    "水管"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "zhuan-men-you-qi",
+   "trades": [
+    "油漆"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "yi-xuan-zhuang-shi-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "tian-fu-lai",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "ni-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "ri-chu-jian-zhu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "旧金山"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "other"
+  },
+  {
+   "slug": "wan-qu-mei-jia-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "zhuan-ye-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "bay-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "hong-wei-zhuang-huang",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "sun-shi-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "xin-qu-hua-yuan",
+   "trades": [
+    "园艺/庭院"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "slamhomes",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "fang-wu-zhuang-xiu-shi-hui",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "shi-xian-sheng",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "danny-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "zhuan-ye-yu-shi-chu-fang-zhuang-xiu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "半岛"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "sun-shifu",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "东湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wanqu-zhuangxiu-quanneng-xiaozhang",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "地板",
+    "油漆"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wanqu-zhuangxiu-feige",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "jerryids-design",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wanjiang-jiaju-kuaixiu",
+   "trades": [
+    "装修",
+    "电工",
+    "水管",
+    "小修补/Handyman"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wanqu-jack-taosheng-zhuangxiu",
+   "trades": [
+    "装修",
+    "盖新房/加建",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "暖气空调",
+    "油漆"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "wanqu-guandao-shutong-tiger",
+   "trades": [
+    "水管",
+    "通渠",
+    "屋顶",
+    "地板",
+    "小修补/Handyman"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "buildin-pro-wanqu-zhuye",
+   "trades": [
+    "盖新房/加建"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "valley-forge-builders",
+   "trades": [
+    "装修",
+    "盖新房/加建"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "blueprint-home-renovation",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "tagold-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "南湾"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "excellence-hvac",
+   "trades": [
+    "暖气空调"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  }
+ ]
+}
