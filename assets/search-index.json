@@ -2117,11 +2117,15 @@
    "slug": "vanscope-construction",
    "trades": [
     "装修",
-    "电工",
-    "水管"
+    "盖新房/加建",
+    "厨浴翻新",
+    "电工"
    ],
    "regions": [
-    "东湾"
+    "南湾",
+    "东湾",
+    "半岛",
+    "旧金山"
    ],
    "cities": [],
    "languages": [],
