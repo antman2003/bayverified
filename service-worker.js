@@ -4,7 +4,7 @@
 // Offline: cached page, else redirect home. Bump CACHE only when the CORE list or
 // the caching policy changes and old entries should be purged.
 const CACHE = 'bayverified-v3'; // v3: smart search P2 2026-12-14, purge old js/css
-const CORE = ['/', '/directory.html', '/assets/css/style.css?v=4b10d32b3e', '/assets/js/main.js?v=8a6d770444', '/assets/search-index.json?v=711c5cb369',
+const CORE = ['/', '/directory.html', '/assets/css/style.css?v=4b10d32b3e', '/assets/js/main.js?v=6fabed2368', '/assets/search-index.json?v=acf61003ad',
   '/assets/icons/icon-192.png?v=2', '/assets/icons/icon-512.png?v=2', '/manifest.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
