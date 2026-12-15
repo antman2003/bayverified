@@ -80,3 +80,14 @@
 .match-reasons{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 2px}
 .match-badge{display:inline-flex;align-items:center;background:#e8f3ee;border:1px solid #b9d8c6;border-radius:999px;color:#1d5c3d;font-size:.78rem;font-weight:700;padding:3px 10px;white-space:nowrap}
 .contractor-card.match-top{border-color:#2e7d52;box-shadow:0 0 0 1px #2e7d52 inset}
+
+/* v1.15 homepage UX (2026-12-14, Opus review C1/C2/C3/C5): example links, sample-card label,
+   latest-verified line; mobile-only intro reposition via flex order (DOM unchanged, desktop untouched) */
+.search-examples{margin:10px 0 0;font-size:.88rem;color:var(--muted);text-align:center}
+.search-examples a{display:inline-block;padding:6px 0;font-weight:600}
+.feature-label{font-size:1rem;margin:0 0 6px;color:var(--text)}
+.feature-note{margin:0 0 14px}
+.latest-verified{margin:12px 0 0;font-size:.85rem;color:var(--muted);text-align:center}
+.latest-verified time{font-weight:650;color:var(--text)}
+.trust-panel .latest-verified{margin:0 0 4px;padding-top:12px}
+@media (max-width:850px){.home-search{display:flex;flex-direction:column}.home-search>h1{order:0}.home-search>.mobile-stats{order:1}.home-search>.search-form{order:2}.home-search>.search-examples{order:3}.home-search>.method-hint{order:4}.home-search>p.small-muted{order:5;margin:22px 0 0}.feature-label{margin-top:6px}}
