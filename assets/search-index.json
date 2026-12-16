@@ -1993,10 +1993,13 @@
   {
    "slug": "d-j-remodeling",
    "trades": [
-    "装修"
+    "装修",
+    "盖新房/加建",
+    "厨浴翻新"
    ],
    "regions": [
-    "南湾"
+    "南湾",
+    "半岛"
    ],
    "cities": [],
    "languages": [],
@@ -2107,7 +2110,7 @@
     "装修"
    ],
    "regions": [
-    "东湾"
+    "湾区"
    ],
    "cities": [],
    "languages": [],
