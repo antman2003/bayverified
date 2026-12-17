@@ -1,6 +1,6 @@
 {
  "schema_version": "p2-2026-12-14",
- "count": 240,
+ "count": 241,
  "city_region": {
   "Sunnyvale": "南湾",
   "San Jose": "南湾",
@@ -3620,6 +3620,19 @@
    "trades": [
     "装修",
     "盖新房/加建"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "ak-plumbing",
+   "trades": [
+    "水管",
+    "通渠"
    ],
    "regions": [
     "湾区"
