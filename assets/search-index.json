@@ -1,6 +1,6 @@
 {
  "schema_version": "p2-2026-12-14",
- "count": 241,
+ "count": 243,
  "city_region": {
   "Sunnyvale": "南湾",
   "San Jose": "南湾",
@@ -3640,6 +3640,47 @@
    "cities": [],
    "languages": [],
    "license_state": "verified"
+  },
+  {
+   "slug": "lyon-handyman",
+   "trades": [
+    "装修",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "通渠",
+    "屋顶",
+    "地板",
+    "瓷砖",
+    "油漆",
+    "门窗",
+    "小修补/Handyman"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "bay-area-handyman-repair",
+   "trades": [
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "屋顶",
+    "地板",
+    "瓷砖",
+    "木工",
+    "油漆"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
   }
  ]
 }
