@@ -1,6 +1,6 @@
 {
  "schema_version": "p2-2026-12-14",
- "count": 243,
+ "count": 244,
  "city_region": {
   "Sunnyvale": "南湾",
   "San Jose": "南湾",
@@ -3681,6 +3681,18 @@
    "cities": [],
    "languages": [],
    "license_state": "unknown"
+  },
+  {
+   "slug": "cdl-88-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
   }
  ]
 }
