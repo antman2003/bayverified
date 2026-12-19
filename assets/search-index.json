@@ -1,6 +1,6 @@
 {
  "schema_version": "p2-2026-12-14",
- "count": 244,
+ "count": 245,
  "city_region": {
   "Sunnyvale": "南湾",
   "San Jose": "南湾",
@@ -3693,6 +3693,21 @@
    "cities": [],
    "languages": [],
    "license_state": "verified"
+  },
+  {
+   "slug": "elephant-windows-doors",
+   "trades": [
+    "门窗"
+   ],
+   "regions": [
+    "湾区",
+    "南湾"
+   ],
+   "cities": [
+    "Santa Clara"
+   ],
+   "languages": [],
+   "license_state": "unknown"
   }
  ]
 }
