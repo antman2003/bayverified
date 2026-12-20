@@ -214,7 +214,7 @@
     if (index || indexFailed) { cb(); return; }
     if (loading) return;
     loading = true;
-    fetch('/assets/search-index.json?v=5e614f8315').then(function (r) {
+    fetch('/assets/search-index.json?v=b7186a0ece').then(function (r) {
       if (!r.ok) throw new Error(r.status);
       return r.json();
     }).then(function (d) {

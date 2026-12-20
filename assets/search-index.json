@@ -2234,12 +2234,15 @@
   {
    "slug": "raymond-construction",
    "trades": [
-    "装修"
+    "装修",
+    "盖新房/加建"
    ],
    "regions": [
     "东湾"
    ],
-   "cities": [],
+   "cities": [
+    "Fremont"
+   ],
    "languages": [],
    "license_state": "verified"
   },

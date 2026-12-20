@@ -3,8 +3,8 @@
 // never stale while online. Images/icons: stale-while-revalidate.
 // Offline: cached page, else redirect home. Bump CACHE only when the CORE list or
 // the caching policy changes and old entries should be purged.
-const CACHE = 'bayverified-v4'; // v4: homepage UX 2026-12-14, purge old css/html
-const CORE = ['/', '/directory.html', '/assets/css/style.css?v=b9457c65c4', '/assets/js/main.js?v=cadfcffee6', '/assets/search-index.json?v=5e614f8315',
+const CACHE = 'bayverified-v5'; // v5: homepage brand 2026-12-19, purge old css/html
+const CORE = ['/', '/directory.html', '/assets/css/style.css?v=4120d555e2', '/assets/js/main.js?v=e7ed05d276', '/assets/search-index.json?v=b7186a0ece',
   '/assets/icons/icon-192.png?v=2', '/assets/icons/icon-512.png?v=2', '/manifest.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
