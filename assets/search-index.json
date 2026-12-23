@@ -1,6 +1,6 @@
 {
  "schema_version": "p2-2026-12-14",
- "count": 245,
+ "count": 247,
  "city_region": {
   "Sunnyvale": "南湾",
   "San Jose": "南湾",
@@ -3709,6 +3709,31 @@
    "cities": [
     "Santa Clara"
    ],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "pingming-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "bay-area-toolman",
+   "trades": [
+    "装修",
+    "厨浴翻新"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
    "languages": [],
    "license_state": "unknown"
   }
