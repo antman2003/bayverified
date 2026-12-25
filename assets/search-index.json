@@ -1,6 +1,6 @@
 {
  "schema_version": "p2-2026-12-14",
- "count": 247,
+ "count": 251,
  "city_region": {
   "Sunnyvale": "南湾",
   "San Jose": "南湾",
@@ -3729,6 +3729,64 @@
    "trades": [
     "装修",
     "厨浴翻新"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "terra-north-design-build",
+   "trades": [
+    "装修",
+    "盖新房/加建"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "chz-construction",
+   "trades": [
+    "装修"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "verified"
+  },
+  {
+   "slug": "zhang-architects",
+   "trades": [
+    "盖新房/加建"
+   ],
+   "regions": [
+    "湾区"
+   ],
+   "cities": [],
+   "languages": [],
+   "license_state": "unknown"
+  },
+  {
+   "slug": "kaixuan-construction",
+   "trades": [
+    "装修",
+    "盖新房/加建",
+    "厨浴翻新",
+    "电工",
+    "水管",
+    "地板",
+    "瓷砖",
+    "油漆",
+    "门窗",
+    "铁艺/围栏"
    ],
    "regions": [
     "湾区"
